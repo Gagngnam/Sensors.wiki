@@ -1,0 +1,10 @@
+Welcome to the Sensors wiki!
+
+Assuming that at least four receivers of sound signal are enough to simulate a 3d enviroment that ressembles the characteristics of the square. The first part of the project is to use an existing engine to perform similar tasks and the second part is to perform tests¹. Actually it have to had a error calculation to know the range of processing of underlying parts of the "station". Using ceramic² shields to perform the same category of tests¹. Introduction of code after doing the tests (regardless of results). K³
+
+[1][2] Not ceramic specifically, but the blocking.
+[3] Nearest cell. 
+
+= == === nearest neighbour. 
+
+((*I wish that it really became something rather than my redundancy (forget all above).*))
